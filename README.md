@@ -19,16 +19,18 @@
 
 ```python
 amjad = {
-    "builds":     ["LLM agents", "RAG pipelines", "knowledge graphs", "document pipelines", "full-stack apps"],
-    "ships_to":   ["factory floors", "robots", "construction sites", "browsers", "phones"],
-    "currently":  "Software Engineer (Student Assistant) @ ABB",
-    "studies":    "M.Sc. AI & Machine Learning, TU Darmstadt (graduating March 2027)",
-    "speaks":     {"English": "native level", "German": "basic, improving"},
-    "looking_for": "a full-time AI / ML / software engineering role",
+    "builds":      ["LLM agents", "RAG pipelines", "knowledge graphs", "document pipelines", "full-stack apps"],
+    "ships_to":    ["factory floors", "Azure", "robots", "construction sites", "power grids", "browsers", "phones"],
+    "currently":   "Software Engineer (Student Assistant) @ ABB",
+    "studies":     "M.Sc. AI & Machine Learning, TU Darmstadt (graduating March 2027)",
+    "speaks":      {"English": "C2", "Malayalam": "C2", "German": "B1", "Hindi": "A2"},
+    "looking_for": "a full-time AI / ML / software engineering role from April 2027",
 }
 ```
 
-Most LLM demos stop at a chat window. Mine tend to end up attached to something physical: a CNC machine, a receptionist robot, an industrial asset, a road under construction. I like the part where the model has to be right because something real happens next.
+I build LLM agents, RAG pipelines and knowledge graph systems that run in production at ABB, and I work full-stack with Python, FastAPI, TypeScript and React.
+
+Most LLM demos stop at a chat window. Mine tend to end up attached to something physical: a CNC machine, a receptionist robot, an industrial asset, a road under construction, a power grid in a crisis. I like the part where the model has to be right because something real happens next.
 
 ### Me, in characters
 
@@ -81,44 +83,60 @@ Most LLM demos stop at a chat window. Mine tend to end up attached to something 
 
 ### What I've built
 
+**♻️ Digital product passport framework — ABB (2025 – now)**
+Designed, built and deployed the digital framework for an Asset Administration Shell (AAS) based product passport that supports sustainable machine development. ABB's automation team uses it. I'm back at ABB extending it with new features for automation and industrial design experts, and I deploy and maintain it on Microsoft Azure (App Service, Storage Account, Azure OpenAI) with FastAPI and TypeScript, pulling in several data sources.
+
 **🏭 Agentic AI for industrial assets — ABB (Master's thesis)**
-An orchestrator-based agent framework that pulls from several data sources and returns one grounded, aggregated answer, built on an LLM-enhanced Asset Administration Shell environment with a Neo4j knowledge graph as its knowledge base.
+An orchestrator-based agent framework that links several data sources and returns one grounded, aggregated answer. It sits inside an LLM-enhanced AAS environment built with Azure DevOps, with a Neo4j knowledge graph I designed as its knowledge base, served through a Python FastAPI backend.
 
-**♻️ Digital product passport framework — ABB**
-Designed and developed the digital framework for an AAS-based product passport supporting sustainable machine development. It is in use by ABB's automation team, and I'm back at ABB extending it to be more powerful and dynamic for industry experts.
+**⚡ Crisis Graph: crisis response intelligence for grid operators**
+Built with a team at Elia Group's Grid Infrastructure Hackathon. It merges the e-mails, calls and chats of a grid crisis into one shared picture with a source behind every fact. I designed the Neo4j knowledge graph of time-stamped facts that flags outdated figures and people who were never told, served through FastAPI to a React/TypeScript map, with LLM extraction in English, Dutch and French.
 
-**🚁 Raven: drone-based billing for road construction**
+**🚁 Raven: drone-based billing for road construction (🥇 hackathon winner)**
 A web app that turns two drone surveys of a road site into an interim invoice German public clients can verify. I built the React/TypeScript front end (GeoTIFF flights and GAEB contract bills in, 15 checks before anything is billed, GAEB/PDF/CSV out) and designed the HTTP API to a GPU service running YOLO object detection.
 
 **🧾 Desvio: integrity workbench for construction bills**
-Checks bills of quantities for errors across Excel, CSV, GAEB, Word and scanned PDFs. I built the document extraction pipeline, the validation checks (arithmetic, totals, units, duplicates) with evidence for every finding, and the FastAPI + React reviewer workflow to confirm, correct and export them.
+Checks bills of quantities for errors across Excel, CSV, GAEB, Word and scanned PDFs. I built the document extraction pipeline, the validation checks (arithmetic, totals, units, duplicates) with evidence for every finding, and the FastAPI + React/TypeScript reviewer workflow to confirm, correct and export them.
+
+**🚩 Red-Flagger: privacy-first browser extension for terms & conditions**
+An open-source Chrome and Firefox extension that reads signup pages and their linked policies and flags risky clauses (auto-renewals, arbitration, data selling) in plain English, entirely on the user's device. Regex rules plus an on-device embedding model, which caught about 70% of the reworded clauses the rules missed, with no false alarms.
 
 **🗣️ Talk to the machine — PTW, TU Darmstadt**
-An LLM for an industrial machine's HMI: operators describe what they want in plain language, the model generates the G-code and answers questions about the machine.
+An LLM-based assistant for an industrial machine's HMI: operators describe what they want in plain language, the model generates the G-code and answers questions about the machine.
 
 **🤖 Norra, the receptionist robot**
 A bilingual (German/English) receptionist app for the OrionStar GreetingBot Nova: visitor check-in, appointment booking, package delivery, badge printing and robot-guided wayfinding. FastAPI backend wired into Microsoft 365 calendars and email, with AgentOS speech plus local rule-based intent recognition so it keeps working when the cloud doesn't.
 
 **🎬 Disjoint Temporal Branching — video understanding research**
-Faster Video Moment Retrieval on long-form video by combining Video Parallel Scaling, training-free prompting (Chrono) and speculative decoding, with LLM debate explored as a way to merge parallel branches.
+Faster Video Moment Retrieval on long-form video by combining Video Parallel Scaling, training-free prompting (Chrono) and speculative decoding, cutting inference latency while making predictions more stable.
 
 **🎤 TEDxTUDarmstadt website**
-Led the redesign and development as IT & Operations Team Lead. The site brought in 250 registrations for the November 2025 event.
+Led the redesign and development as IT & Operations Team Lead, and ran the event's IT operations. The site brought in 250 registrations for the November 2025 event.
 
-**❤️ Federated learning research — Qatar University**
-Privacy-preserving arrhythmia detection on IoT devices, plus federated learning and a comparative ML study for small-signal stability in power systems.
+**🔌 Research — Qatar University**
+A mobile and web HMI app for a smart converter, using Firebase Realtime Database and MQTT for fast communication. Earlier: privacy-preserving arrhythmia detection on IoT devices with federated learning, and a comparative ML study for small-signal stability in power systems.
 
 ---
 
 ### Toolbox
 
-**AI / GenAI** &nbsp; PyTorch · RAG · LangChain · MCP · LLMOps · Vector Databases · NLP · Computer Vision (YOLO) · Federated Learning
+**Languages** &nbsp; Python · TypeScript · JavaScript · Kotlin · Java · C++
 
-**Web & Mobile** &nbsp; React · Next.js · TypeScript · Node.js · Express · Flask · FastAPI · React Native · Kotlin · Jetpack Compose
+**GenAI & LLMs** &nbsp; LLM Agents · Multi-Agent Orchestration · RAG · LangChain · MCP · Prompt Engineering · Azure OpenAI · OpenAI API · Anthropic API · Vector Databases · Knowledge Graphs · LLMOps
 
-**Data** &nbsp; Neo4j · SQL · MongoDB · Firebase · Asset Administration Shell
+**AI / ML** &nbsp; PyTorch · scikit-learn · Hugging Face · Pandas · NumPy · NLP · Computer Vision (YOLO) · Federated Learning
 
-**Also** &nbsp; Python · C++ · Java · Docker · MQTT · Figma · Agile Scrum
+**Backend** &nbsp; FastAPI · Flask · Node.js · Express · REST APIs · MQTT
+
+**Frontend & Mobile** &nbsp; React · Next.js · Svelte · Tailwind CSS · Vite · React Native · Jetpack Compose · Browser Extensions (Chrome, Firefox)
+
+**Data** &nbsp; Neo4j · MongoDB · SQL · Firebase · Snowflake
+
+**Cloud & DevOps** &nbsp; Microsoft Azure (App Service, Azure OpenAI, Blob Storage) · Azure DevOps · Docker · Git · CI/CD · Vercel · Linux
+
+**Testing & Practices** &nbsp; pytest · Vitest · Unit & End-to-End Testing · Agile/Scrum
+
+**Industry Standards** &nbsp; Asset Administration Shell (AAS) · Industry 4.0 · GAEB
 
 ---
 
@@ -127,8 +145,8 @@ Privacy-preserving arrhythmia detection on IoT devices, plus federated learning 
 - 🥇 **1st place**, Microsoft Summer Mini-Hackathon 2026 ("Wild Track" challenge)
 - 🥇 **1st place**, CTRL Construction Hackathon 2026 ("Eyes in the Sky" challenge)
 - ✍️ Founded the **Qatar University Writers' Club** and grew it to around 300 members, running workshops with partners including the US Embassy in Qatar
-- 🎓 B.Sc. Computer Science, Qatar University: 4× Dean's List, 1× Vice President's List
-- 📜 IBM RAG & Agentic AI · Stanford/DeepLearning.AI Machine Learning Specialization · Snowflake Data Engineering & Generative AI
+- 🎓 B.Sc. Computer Science, Qatar University: GPA 3.41/4, 4× Dean's List, 1× Vice President's List
+- 📜 IBM RAG & Agentic AI · Stanford/DeepLearning.AI Machine Learning Specialization · Snowflake Data Engineering & Generative AI · Google AI Essentials · Microsoft Career Essentials in Generative AI and in Software Development
 
 ---
 
